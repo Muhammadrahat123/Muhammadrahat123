@@ -1,3 +1,4 @@
+![GitHub Profile Banner](./wide_cinematic_dark_blue_tech_themed_github_banner.png)
 # Hi, I'm Muhammad Rahat Jarral
 
 I'm a Software Engineering student at COMSATS University Islamabad, Abbottabad Campus.
