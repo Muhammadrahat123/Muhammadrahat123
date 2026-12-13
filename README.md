@@ -6,9 +6,24 @@ I'm interested in understanding how software is designed, developed, tested, and
 
 ## Technical Skills
 
-- **Programming Languages:** Java, Python, C, C++
-- **Mobile Development:** Flutter, Dart
-- **Web Technologies:** HTML, CSS, JavaScript
+## 🛠️ Technology Stack
+
+### Programming Languages
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=java,python,c,cpp](https://skillicons.dev/icons?i=java,python,c,cpp)" /> \</p>
+
+### Mobile Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=flutter,dart](https://skillicons.dev/icons?i=flutter,dart)" />
+\</p>
+
+### Web Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js](https://skillicons.dev/icons?i=html,css,js)" />
+\</p>
+
 
 ## Areas of Interest
 
